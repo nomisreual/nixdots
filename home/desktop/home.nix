@@ -26,21 +26,21 @@
     };
     tmux.enable = true;
     hyprland = {
-      enable = true;
+      enable = false;
       settings.monitors = [
         {monitor = "DP-3, 1920x1080@165, 0x0, 1";}
         {monitor = "DP-2, 1920x1080@165, 1920x0, 1";}
       ];
     };
-    hypridle.enable = true;
-    hyprlock.enable = true;
+    hypridle.enable = false;
+    hyprlock.enable = false;
     hyprpaper = {
       enable = false;
       settings = {
         wallpaper = "/home/simon/Pictures/Wallpapers/nix-wallpaper-binary-black.png";
       };
     };
-    wayle.enable = true;
+    wayle.enable = false;
     swaynotificationcenter.enable = false;
     gtk.enable = true;
   };

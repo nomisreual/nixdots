@@ -111,6 +111,6 @@
       };
     };
     # used by wayle as wallpaper engine
-    services.awww.enable = true;
+    services.awww.enable = false;
   };
 }

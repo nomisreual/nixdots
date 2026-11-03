@@ -16,7 +16,7 @@
   printing.enable = true;
   scan.enable = true;
   hyprland.enable = true;
-  plasma.enable = false;
+  plasma.enable = true;
   niri.enable = false;
   greetd.enable = false;
   nomisos.ly.enable = true;
