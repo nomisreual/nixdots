@@ -39,8 +39,6 @@
     supportedFilesystems = ["nfs"];
     # Silence text output
     consoleLogLevel = 3;
-    initrd.verbose = false;
-    initrd.systemd.enable = true;
     kernelParams = [
       # for plymouth
       "quiet"
